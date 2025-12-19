@@ -28,6 +28,7 @@ export default function Card({
   });
 
   const rotateX = useTransform(scrollYProgress, [0, 1], [0, 90]);
+  const opacity = useTransform(scrollYProgress, [0.95, 1], [1, 0]);
 
   return (
     <div style={{ perspective: "1000px", transformStyle: "preserve-3d" }}>
@@ -37,6 +38,7 @@ export default function Card({
         style={{
           rotateX,
           transformStyle: "preserve-3d",
+          opacity,
         }}
       >
         <div className="flex w-full items-start justify-start lg:w-1/4 lg:items-start lg:justify-start">
