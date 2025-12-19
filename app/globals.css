@@ -10,6 +10,7 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+  --font-space-grotesk: var(--font-space-grotesk);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -17,6 +18,22 @@
     --background: #0a0a0a;
     --foreground: #ededed;
   }
+}
+
+@utility text-fluid-sm {
+  font-size: clamp(14px, 1.33vw, 20px);
+}
+
+@utility text-fluid-md {
+  font-size: clamp(32px, 2.58vw, 42px);
+}
+
+@utility text-fluid-lg {
+  font-size: clamp(48px, 3.55vw, 64px);
+}
+
+@utility text-fluid-xl {
+  font-size: clamp(84px, 7.5vw, 120px);
 }
 
 body {
